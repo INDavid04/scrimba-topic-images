@@ -1,0 +1,23 @@
+{
+  "name": "scrimba-topic-images",
+  "homepage": "https://indavid04.github.io/scrimba-topic-images",
+  "description": "https://scrimba.com/fullstack-path-c0fullstack/~0b/s0d7rd48dg/head",
+  "scripts": {
+    "watch": "webpack -w",
+    "build": "webpack",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d ."
+  },
+  "dependencies": {
+    "react": "16.13.1",
+    "react-dom": "16.13.1",
+    "webpack": "^2.0"
+  },
+  "devDependencies": {
+    "babel-core": "^6.0",
+    "babel-loader": "^7.0",
+    "babel-preset-env": "*",
+    "babel-preset-react": "*",
+    "gh-pages": "^6.3.0"
+  }
+}
