@@ -1,12 +1,12 @@
-# Getting Started
-Install the dependencies and run the project in watch mode
-```
-npm install
-npm run build # or watch to rebuild on change
-open index.html
-```
-Note that using Webpack is obselete and this archive has been provided
-for compatibility reasons. Prefer using Vite, check it at https://vitejs.dev
+# Scrimba | Topic Images
+A small React application built as part of the [Scrimba](https://scrimba.com/) courses, which fetches random photos from the Unsplash API based on a custom search query.
+
+## 🛠️ Technologies Used
+- React (Hooks: `useState`, `useEffect`, `useRef`)
+- JavaScript (ES6+)
+- CSS3 / Flexbox / Grid
+- Unsplash API[cite: 3]
+
 ## About Scrimba
 
 At Scrimba our goal is to create the best possible coding school at the cost of a gym membership! 💜
